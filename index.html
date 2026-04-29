@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf3ec" />
+  <meta name="color-scheme" content="light" />
+
+  <title>תמי זיגמונד · קוסמטיקאית מקצועית | קליניקה בוטיק לטיפולי פנים מתקדמים</title>
+  <meta name="description" content="תמי זיגמונד — קוסמטיקאית מוסמכת. קליניקה בוטיק לטיפולי פנים מתקדמים, אנטי-אייג׳ינג, פילינג כימי, מיקרונידלינג, עיצוב גבות וטיפולים מותאמים אישית. הזמנת תור אונליין." />
+  <meta name="keywords" content="קוסמטיקאית, תמי זיגמונד, טיפולי פנים, אנטי אייג׳ינג, פילינג כימי, מיקרונידלינג, עיצוב גבות, קוסמטיקה רפואית, קליניקת יופי" />
+  <meta name="author" content="תמי זיגמונד" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tamizigmond.example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:site_name" content="תמי זיגמונד · קוסמטיקאית" />
+  <meta property="og:title" content="תמי זיגמונד · קוסמטיקאית מקצועית" />
+  <meta property="og:description" content="קליניקה בוטיק לטיפולים מתקדמים — מגע של אומנות, יופי שמתחיל בעור שלך." />
+  <meta property="og:image" content="https://tamizigmond.example.com/og-cover.jpg" />
+  <meta property="og:url" content="https://tamizigmond.example.com/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="תמי זיגמונד · קוסמטיקאית מקצועית" />
+  <meta name="twitter:description" content="קליניקה בוטיק לטיפולים מתקדמים — יופי שמתחיל בעור שלך." />
+
+  <!-- Structured Data: Local Business / Beauty Salon -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "תמי זיגמונד · קוסמטיקאית",
+    "image": "https://tamizigmond.example.com/og-cover.jpg",
+    "url": "https://tamizigmond.example.com/",
+    "telephone": "+972-50-123-4567",
+    "priceRange": "₪₪",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "רחוב הראשי 12",
+      "addressLocality": "תל אביב",
+      "addressCountry": "IL"
+    },
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification","dayOfWeek": ["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens": "09:00","closes": "19:00"},
+      {"@type": "OpeningHoursSpecification","dayOfWeek": "Friday","opens": "09:00","closes": "13:00"}
+    ],
+    "sameAs": [
+      "https://www.instagram.com/",
+      "https://www.facebook.com/",
+      "https://www.tiktok.com/"
+    ],
+    "aggregateRating": {"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"187"}
+  }
+  </script>
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='%23cc7a6e'/><stop offset='1' stop-color='%238b3d33'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='%23faf3ec'/><text x='50%25' y='54%25' font-family='Georgia,serif' font-size='44' fill='url(%23g)' text-anchor='middle' dominant-baseline='middle'>ת</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bellefair&family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Heebo:wght@300;400;500;600;700;800;900&display=swap">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">דלגי לתוכן הראשי</a>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Marquee announcement -->
+  <div class="marquee" role="presentation" aria-hidden="true">
+    <div class="marquee__track">
+      <span>· הזמנת תור אונליין · ייעוץ ראשוני ללא עלות · קליניקה בוטיק · טכנולוגיות מתקדמות · מוצרים פרא־רפואיים · מעל 14 שנות ניסיון · התאמה אישית לכל לקוחה ·</span>
+      <span>· הזמנת תור אונליין · ייעוץ ראשוני ללא עלות · קליניקה בוטיק · טכנולוגיות מתקדמות · מוצרים פרא־רפואיים · מעל 14 שנות ניסיון · התאמה אישית לכל לקוחה ·</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="תמי זיגמונד · עמוד הבית">
+        <span class="brand__mark" aria-hidden="true">ת</span>
+        <span class="brand__text">
+          <span class="brand__name">תמי זיגמונד</span>
+          <span class="brand__sub">קוסמטיקאית · Est. 2010</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="ניווט ראשי">
+        <ul>
+          <li><a href="#services">טיפולים</a></li>
+          <li><a href="#about">אודות</a></li>
+          <li><a href="#gallery">גלריה</a></li>
+          <li><a href="#testimonials">ממליצות</a></li>
+          <li><a href="#contact">יצירת קשר</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary btn--sm header__cta">קבעי תור</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul>
+        <li><a href="#services">טיפולים</a></li>
+        <li><a href="#about">אודות</a></li>
+        <li><a href="#gallery">גלריה</a></li>
+        <li><a href="#testimonials">ממליצות</a></li>
+        <li><a href="#contact">יצירת קשר</a></li>
+        <li><a class="btn btn--primary" href="#contact">קבעי תור</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top" aria-label="ברוכה הבאה">
+      <div class="hero__bg">
+        <span class="hero__watermark" aria-hidden="true">יופי</span>
+        <span class="orb orb--1" aria-hidden="true"></span>
+        <span class="orb orb--2" aria-hidden="true"></span>
+        <span class="orb orb--3" aria-hidden="true"></span>
+        <span class="orb orb--4" aria-hidden="true"></span>
+        <svg class="hero__line" viewBox="0 0 600 80" aria-hidden="true">
+          <path d="M0 40 Q150 0 300 40 T600 40" fill="none" stroke="currentColor" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow reveal" data-delay="0">
+            <span class="eyebrow__dot"></span>
+            קליניקה בוטיק לקוסמטיקה אסתטית · ת״א
+          </p>
+          <h1 class="hero__title">
+            <span class="reveal" data-delay="100">מגע של</span>
+            <span class="reveal hero__title--accent" data-delay="200"><em>אומנות</em>,</span>
+            <span class="reveal" data-delay="300">יופי שמתחיל</span>
+            <span class="reveal" data-delay="400">בעור <span class="hero__title--mark">שלך</span>.</span>
+          </h1>
+          <p class="hero__lede reveal" data-delay="600">
+            תמי זיגמונד מובילה קליניקה בוטיק שבה כל טיפול נבנה במדויק עבורך — שילוב של ידע פרא־רפואי, טכנולוגיות מתקדמות וקשב אנושי שמרגיש כמו פינוק.
+          </p>
+          <div class="hero__cta reveal" data-delay="800">
+            <a href="#contact" class="btn btn--primary">
+              <span>קבעי תור עכשיו</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M14 6l-6 6 6 6"/></svg>
+            </a>
+            <a href="#services" class="btn btn--ghost">לתפריט הטיפולים</a>
+          </div>
+
+          <ul class="hero__pills reveal" data-delay="1000" aria-label="התמחויות">
+            <li>טיפולי פנים</li>
+            <li>אנטי־אייג׳ינג</li>
+            <li>פילינג כימי</li>
+            <li>מיקרונידלינג</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__stage">
+            <div class="hero__sphere">
+              <div class="hero__sphere-shine"></div>
+            </div>
+            <div class="hero__sphere hero__sphere--alt"></div>
+            <div class="hero__petal hero__petal--a"></div>
+            <div class="hero__petal hero__petal--b"></div>
+            <div class="hero__badge" id="rotatingBadge">
+              <svg viewBox="0 0 200 200">
+                <defs>
+                  <path id="badgeCircle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/>
+                </defs>
+                <text class="hero__badge-text">
+                  <textPath href="#badgeCircle">תמי זיגמונד · קוסמטיקה אסתטית · יופי · מאז 2010 · </textPath>
+                </text>
+              </svg>
+              <div class="hero__badge-core">
+                <span>ת</span>
+                <small>זיגמונד</small>
+              </div>
+            </div>
+            <div class="hero__chip hero__chip--rate">
+              <span class="hero__chip-stars" aria-hidden="true">★★★★★</span>
+              <span class="hero__chip-num">4.9</span>
+              <small>187 ממליצות</small>
+            </div>
+            <div class="hero__chip hero__chip--years">
+              <span class="hero__chip-num">14<em>+</em></span>
+              <small>שנות ניסיון</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>גלי עוד</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="במספרים">
+      <div class="container">
+        <ul class="stats__grid">
+          <li class="reveal"><strong data-count="14">0</strong><em>+</em><span>שנות ניסיון מקצועי</span></li>
+          <li class="reveal" data-delay="100"><strong data-count="5200">0</strong><em>+</em><span>טיפולים שבוצעו</span></li>
+          <li class="reveal" data-delay="200"><strong data-count="187">0</strong><em></em><span>חוות דעת חיוביות</span></li>
+          <li class="reveal" data-delay="300"><strong>4.9<em>★</em></strong><span>דירוג ממוצע</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-label="טיפולים">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">— תפריט הטיפולים</p>
+          <h2 class="section-title reveal" data-delay="100">כל טיפול הוא <em>שיחה</em> עם העור שלך.</h2>
+          <p class="section-lede reveal" data-delay="200">לפני שאני בוחרת פרוטוקול, אני שומעת אותך. הטיפולים נבנים בשכבות — ניקוי, החייאה, חיזוק והגנה — כך שהתוצאה נראית טבעית, ומחזיקה.</p>
+        </header>
+
+        <ul class="services__grid">
+          <li class="service reveal" data-tilt>
+            <span class="service__num">01</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="14" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="24" cy="24" r="6" fill="currentColor" opacity=".25"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3>טיפול פנים סיגנייצ׳ר</h3>
+            <p>טיפול עומק מותאם אישית הכולל ניקוי, פילינג עדין, מסכה תרפויטית ועיסוי מנקז. החזרה לעצמך במלוא מובן המילה.</p>
+            <div class="service__meta"><span>75 דק׳</span><span>החל מ־₪380</span></div>
+          </li>
+
+          <li class="service reveal" data-delay="80" data-tilt>
+            <span class="service__num">02</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M24 6c8 8 8 18 0 26-8-8-8-18 0-26z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M14 36c4 3 16 3 20 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3>פילינג כימי</h3>
+            <p>פרוטוקולים בגוונים שונים של חוזק — להחלקה, הבהרה ושיקום מרקם. מחזיר זוהר אמיתי, לא פילטר.</p>
+            <div class="service__meta"><span>45 דק׳</span><span>החל מ־₪450</span></div>
+          </li>
+
+          <li class="service reveal" data-delay="160" data-tilt>
+            <span class="service__num">03</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M8 24h32M24 8v32M14 14l20 20M34 14L14 34" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="24" cy="24" r="3" fill="currentColor"/></svg>
+            </div>
+            <h3>מיקרונידלינג</h3>
+            <p>גירוי מבוקר של ייצור הקולגן. מטפל בצלקות, נקבוביות מורחבות וקווים דקים — בעדינות אבל בעומק.</p>
+            <div class="service__meta"><span>60 דק׳</span><span>החל מ־₪650</span></div>
+          </li>
+
+          <li class="service reveal" data-delay="240" data-tilt>
+            <span class="service__num">04</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M6 28c4-8 12-12 18-12s14 4 18 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="24" cy="20" r="4" fill="currentColor" opacity=".25"/></svg>
+            </div>
+            <h3>אנטי־אייג׳ינג מתקדם</h3>
+            <p>שילוב של רדיו־פריקוונסי, סרומים ביו־פעילים ועיסוי מצמיא. הפנים נדחקות לאחור — בלי לשנות מי את.</p>
+            <div class="service__meta"><span>90 דק׳</span><span>החל מ־₪580</span></div>
+          </li>
+
+          <li class="service reveal" data-delay="320" data-tilt>
+            <span class="service__num">05</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M10 30c8-2 20-2 28 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M14 22c6-1 14-1 20 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="34" r="1.6" fill="currentColor"/><circle cx="34" cy="34" r="1.6" fill="currentColor"/></svg>
+            </div>
+            <h3>עיצוב גבות והשחרת ריסים</h3>
+            <p>עיצוב לפי קווי הפנים שלך — לא לפי טרנד. בחינה של פרופורציות, צבע מותאם, וגימור שמחזיק שבועות.</p>
+            <div class="service__meta"><span>30 דק׳</span><span>החל מ־₪140</span></div>
+          </li>
+
+          <li class="service reveal" data-delay="400" data-tilt>
+            <span class="service__num">06</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="20" cy="18" r="1.6" fill="currentColor"/><circle cx="28" cy="18" r="1.6" fill="currentColor"/><path d="M18 24c2 3 10 3 12 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M14 36h20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3>טיפולי אקנה ממוקדים</h3>
+            <p>פרוטוקול רב־שלבי המבוסס על אבחון מדויק. נקודתי, יסודי, ועדין — בלי לשרוף את המחסום העורי.</p>
+            <div class="service__meta"><span>60 דק׳</span><span>החל מ־₪420</span></div>
+          </li>
+
+          <li class="service reveal" data-delay="480" data-tilt>
+            <span class="service__num">07</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M24 8l4 12h12l-10 8 4 12-10-8-10 8 4-12-10-8h12z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>טיפולי פיגמנטציה</h3>
+            <p>איזון גוון העור והבהרה ממוקדת של כתמי שמש, מלאסמה והיפר־פיגמנטציה — בעזרת חומרים פעילים מהדור החדש.</p>
+            <div class="service__meta"><span>60 דק׳</span><span>החל מ־₪520</span></div>
+          </li>
+
+          <li class="service reveal" data-delay="560" data-tilt>
+            <span class="service__num">08</span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M24 8c-6 6-12 12-12 18a12 12 0 0024 0c0-6-6-12-12-18z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M20 28c0 3 2 5 4 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3>הידרציה עומק</h3>
+            <p>טיפול הצלה לעור צמא ועייף — שכבות של חומצה היאלורונית, מיקרו־מולקולות מזינות ומסכה מצננת.</p>
+            <div class="service__meta"><span>60 דק׳</span><span>החל מ־₪400</span></div>
+          </li>
+        </ul>
+
+        <div class="services__foot reveal">
+          <p>לא בטוחה איזה טיפול מתאים? אני אשמח לבנות איתך תוכנית אישית בייעוץ ראשוני ללא עלות.</p>
+          <a href="#contact" class="btn btn--ghost">דברי איתי</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about" aria-label="על תמי">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="about__portrait">
+            <div class="about__portrait-shape"></div>
+            <span class="about__portrait-letter" aria-hidden="true">ת</span>
+            <span class="about__portrait-name" aria-hidden="true">Tami<br>Zigmond</span>
+            <!-- החליפי בתמונה אמיתית: <img src="portrait.jpg" alt="תמי זיגמונד"> -->
+          </div>
+          <span class="about__sticker about__sticker--a">Est. 2010</span>
+          <span class="about__sticker about__sticker--b">Tel Aviv</span>
+        </div>
+
+        <div class="about__copy">
+          <p class="kicker reveal">— נעים להכיר</p>
+          <h2 class="section-title reveal" data-delay="100">היופי האמיתי, אני מאמינה, הוא <em>בריאות העור</em>.</h2>
+          <div class="about__body reveal" data-delay="200">
+            <p>שמי תמי זיגמונד. אני קוסמטיקאית מוסמכת, פרא־רפואית, ובעלת קליניקה בוטיק קטנה ואינטימית בלב תל אביב. בעשורים שאני בתחום — דבר אחד למדתי: אין שני פרצופים זהים, ואין טיפול אחד שמתאים לכולן.</p>
+            <p>הגישה שלי משלבת ידע טכנולוגי מתקדם עם קשב אנושי. אני אוהבת את האנשים שיושבים אצלי על המיטה לפחות כמו שאני אוהבת את העבודה עצמה — וזה מה שמוביל את כל ההחלטות בקליניקה.</p>
+          </div>
+
+          <ul class="about__list reveal" data-delay="300">
+            <li><span>01</span><div><strong>גישה מדויקת</strong><p>אבחון מקיף לפני בחירת פרוטוקול</p></div></li>
+            <li><span>02</span><div><strong>טכנולוגיות מובילות</strong><p>RF, מיקרונידלינג, פילינגים מהדור החדש</p></div></li>
+            <li><span>03</span><div><strong>מוצרים פרא־רפואיים</strong><p>קוסמצבטיקה ברמה הגבוהה ביותר</p></div></li>
+          </ul>
+
+          <blockquote class="about__quote reveal" data-delay="400">
+            <p>"כל בוקר העור שלך מתחיל מחדש. התפקיד שלי הוא לעזור לו להתחיל טוב יותר."</p>
+            <footer><span>— תמי זיגמונד</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery" aria-label="גלריה">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="kicker reveal">— מבט מהקליניקה</p>
+          <h2 class="section-title reveal" data-delay="100">המקום שבו <em>השקט</em> פוגש את הטיפול.</h2>
+        </header>
+      </div>
+
+      <div class="gallery__strip" role="list">
+        <figure class="gallery__item gallery__item--1 reveal" role="listitem"><figcaption>טיפול הסיגנייצ׳ר</figcaption></figure>
+        <figure class="gallery__item gallery__item--2 reveal" data-delay="80" role="listitem"><figcaption>חדר טיפולים</figcaption></figure>
+        <figure class="gallery__item gallery__item--3 reveal" data-delay="160" role="listitem"><figcaption>סרומים פרא־רפואיים</figcaption></figure>
+        <figure class="gallery__item gallery__item--4 reveal" data-delay="240" role="listitem"><figcaption>פינוקים אחרי טיפול</figcaption></figure>
+        <figure class="gallery__item gallery__item--5 reveal" data-delay="320" role="listitem"><figcaption>הקליניקה בלילה</figcaption></figure>
+        <figure class="gallery__item gallery__item--6 reveal" data-delay="400" role="listitem"><figcaption>מסכה תרפויטית</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials" aria-label="ממליצות">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker reveal">— מה אומרות הלקוחות</p>
+          <h2 class="section-title reveal" data-delay="100">העור מספר את הסיפור. <em>הן</em> מספרות את שלהן.</h2>
+        </header>
+
+        <div class="testimonials__grid">
+          <article class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 מתוך 5">★★★★★</div>
+            <blockquote>"אחרי שנים של ניסיונות והתאכזבויות — תמי הצליחה להחזיר לעור שלי משהו שלא הכרתי. כל סנטימטר מטופל באהבה אמיתית."</blockquote>
+            <footer>
+              <span class="testimonial__avatar" aria-hidden="true">ש</span>
+              <div><strong>שירה ל.</strong><small>לקוחה מאז 2019</small></div>
+            </footer>
+          </article>
+
+          <article class="testimonial reveal" data-delay="120">
+            <div class="testimonial__stars" aria-label="5 מתוך 5">★★★★★</div>
+            <blockquote>"היא קוסמטיקאית שמקשיבה לפני שהיא ממליצה. זה נשמע מובן מאליו, אבל בפועל זה נדיר. תוצאה — עור שמרגיש כמו שלי, אבל גרסת בוקר אחרי לילה טוב."</blockquote>
+            <footer>
+              <span class="testimonial__avatar" aria-hidden="true">ה</span>
+              <div><strong>הילה ב.</strong><small>טיפול אנטי־אייג׳ינג</small></div>
+            </footer>
+          </article>
+
+          <article class="testimonial reveal" data-delay="240">
+            <div class="testimonial__stars" aria-label="5 מתוך 5">★★★★★</div>
+            <blockquote>"באתי לפילינג ויצאתי עם תוכנית טיפול עוצרת נשימה. אחרי שלושה מפגשים, גם בני הזוג שלנו לוקח אלי ייעוץ לפני אירועים. זה אומר הכל."</blockquote>
+            <footer>
+              <span class="testimonial__avatar" aria-hidden="true">מ</span>
+              <div><strong>מאיה ר.</strong><small>טיפולי פיגמנטציה</small></div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-label="יצירת קשר">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="kicker reveal">— יצירת קשר</p>
+          <h2 class="section-title reveal" data-delay="100">בואי <em>נדבר</em>.</h2>
+          <p class="contact__lede reveal" data-delay="200">השאירי פרטים ואחזור אלייך באופן אישי תוך יום עסקים. לתורים דחופים — אפשר ישירות בוואטסאפ.</p>
+
+          <ul class="contact__channels reveal" data-delay="300">
+            <li>
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M3 6c0 9 6 15 15 15l2-4-5-2-2 2c-3-1-5-3-6-6l2-2-2-5z"/></svg>
+              </span>
+              <div><small>טלפון</small><a href="tel:+972501234567">050-123-4567</a></div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <div><small>אימייל</small><a href="mailto:hello@tamizigmond.co.il">hello@tamizigmond.co.il</a></div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 22s7-7 7-13a7 7 0 10-14 0c0 6 7 13 7 13z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <div><small>הקליניקה</small><span>רחוב הראשי 12, תל אביב</span></div>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v6l4 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <small>שעות פעילות</small>
+                <span>א׳–ה׳ · 9:00–19:00</span>
+                <span>ו׳ · 9:00–13:00</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal" data-delay="200" novalidate aria-label="טופס יצירת קשר">
+          <h3>קביעת תור</h3>
+
+          <div class="field">
+            <label for="name">שם מלא</label>
+            <input id="name" name="name" type="text" required autocomplete="name" placeholder="איך לקרוא לך?" />
+          </div>
+
+          <div class="field">
+            <label for="phone">טלפון</label>
+            <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="050-0000000" />
+          </div>
+
+          <div class="field">
+            <label for="treatment">סוג הטיפול</label>
+            <select id="treatment" name="treatment">
+              <option value="">בחרי טיפול…</option>
+              <option>טיפול פנים סיגנייצ׳ר</option>
+              <option>פילינג כימי</option>
+              <option>מיקרונידלינג</option>
+              <option>אנטי־אייג׳ינג</option>
+              <option>עיצוב גבות וריסים</option>
+              <option>טיפולי אקנה</option>
+              <option>פיגמנטציה</option>
+              <option>הידרציה עומק</option>
+              <option>ייעוץ ראשוני</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">הערות</label>
+            <textarea id="message" name="message" rows="4" placeholder="ספרי לי קצת על העור שלך, או על מה שמטריד אותך…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block">
+            <span>שלחי הודעה</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M14 6l-6 6 6 6"/></svg>
+          </button>
+          <p class="form-note" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-fine">בלחיצה על שליחה את מאשרת שאחזור אלייך לתיאום. הפרטים שלך לא משותפים עם אף אחד.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <span class="brand__mark" aria-hidden="true">ת</span>
+          <div>
+            <strong>תמי זיגמונד</strong>
+            <p>קוסמטיקה אסתטית · קליניקה בוטיק · תל אביב</p>
+          </div>
+        </div>
+
+        <nav aria-label="ניווט תחתון">
+          <h4>ניווט</h4>
+          <ul>
+            <li><a href="#services">טיפולים</a></li>
+            <li><a href="#about">אודות</a></li>
+            <li><a href="#gallery">גלריה</a></li>
+            <li><a href="#testimonials">ממליצות</a></li>
+            <li><a href="#contact">יצירת קשר</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h4>שעות פעילות</h4>
+          <ul class="site-footer__hours">
+            <li><span>ראשון–חמישי</span><span>9:00 – 19:00</span></li>
+            <li><span>שישי</span><span>9:00 – 13:00</span></li>
+            <li><span>שבת</span><span>סגור</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>עקבי אחרי</h4>
+          <ul class="socials" aria-label="רשתות חברתיות">
+            <li>
+              <a href="https://instagram.com/" aria-label="אינסטגרם" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://facebook.com/" aria-label="פייסבוק" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M14 22v-8h3l1-4h-4V7c0-1 .5-2 2-2h2V2h-3c-3 0-4 2-4 4v4H8v4h3v8z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://tiktok.com/" aria-label="טיקטוק" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M14 3v11a4 4 0 11-4-4M14 3c0 3 2 5 5 5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/972501234567" aria-label="וואטסאפ" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3 21l1.5-4A8.5 8.5 0 1112 20a8.5 8.5 0 01-4-1l-5 2z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M9 9c0 4 3 6 6 6l1-1-2-2-1 1c-1 0-3-2-3-3l1-1-2-2z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__base">
+        <p>© <span id="year"></span> תמי זיגמונד · כל הזכויות שמורות.</p>
+        <p><a href="#top">חזרה למעלה ↑</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="whatsapp-fab" href="https://wa.me/972501234567" target="_blank" rel="noopener" aria-label="צרי קשר בוואטסאפ">
+    <span class="whatsapp-fab__pulse" aria-hidden="true"></span>
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+      <path fill="#fff" d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm7.6 18.4c-.3.9-1.7 1.8-2.4 1.9-.7.1-1.5.4-5-1.1-4.2-1.8-7-6.1-7.2-6.4-.2-.3-1.7-2.3-1.7-4.4 0-2.1 1.1-3.1 1.5-3.6.4-.4.9-.5 1.2-.5h.9c.3 0 .7-.1 1.1.8.4.9 1.2 3 1.3 3.2.1.2.2.5 0 .8-.2.3-.3.4-.5.7-.3.3-.5.6-.7.9-.2.3-.5.6-.2 1.1.3.5 1.2 2 2.6 3.3 1.8 1.6 3.3 2.1 3.8 2.4.5.3.8.2 1.1-.1.3-.4 1.2-1.4 1.5-1.9.3-.5.6-.4 1-.2.4.2 2.5 1.2 2.9 1.4.4.2.7.3.8.5.1.2.1 1.1-.2 2z"/>
+    </svg>
+    <span class="whatsapp-fab__label">דברי איתי</span>
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="חזרה למעלה">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 14l6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
